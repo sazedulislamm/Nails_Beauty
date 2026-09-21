@@ -74,11 +74,11 @@ At the moment, the application behaves primarily as a polished frontend prototyp
 - `/dashboard/help`
 - `/dashboard/report`
 - `/dashboard/services`
-- `/dashboard/settings`
+- `/dashboard/settings` 
 - `/dashboard/staff`
 - `/dashboard/testimonials`
 
-## Project Structure
+## Project Structure 
 
 ```text
 app/
@@ -153,4 +153,4 @@ If this project is moving toward production, the most valuable next improvements
 
 ## Status
 
-The project builds successfully with `npm run build` and is in a strong state for frontend presentation, portfolio use, UI iteration, and backend integration work.
+The project builds successfully with `npm run build` and is in a strong state for frontend presentation, portfolio use, UI iteration, and backend integration work. 
